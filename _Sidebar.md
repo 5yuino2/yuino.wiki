@@ -1,0 +1,1 @@
+[FC2博客](http://yuino52.blog.fc2blog.us/)
