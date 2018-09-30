@@ -1,1 +1,1 @@
-Welcome to the yuino wiki!
+试试 wiki 功能
